@@ -1,0 +1,6 @@
+ion-modal {
+  --height: 75%;
+  &::part(handle) {
+    opacity: 0;
+  }
+}
